@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased;
+    font-family: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+    margin: 0;
+  }
+
+  #root {
+    width: 100%;
+    max-width: 100%;
+    text-align: left;
+    min-height: 100svh;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #3f3f46 #09090b;
+  }
+  *::-webkit-scrollbar { width: 6px; height: 6px; }
+  *::-webkit-scrollbar-track { background: #09090b; }
+  *::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 3px; }
+}
+
+@utility glow-green {
+  text-shadow: 0 0 12px rgba(74, 222, 128, 0.6);
+}
+
+@utility glow-red {
+  text-shadow: 0 0 12px rgba(248, 113, 113, 0.6);
+}
+
+@utility card {
+  background-color: theme(colors.zinc.900);
+  border: 1px solid theme(colors.zinc.800);
+  border-radius: theme(borderRadius.xl);
+}
+
+@utility neon-green {
+  color: theme(colors.emerald.400);
+  text-shadow: 0 0 12px rgba(74, 222, 128, 0.6);
+}
+
+@utility neon-red {
+  color: theme(colors.red.400);
+  text-shadow: 0 0 12px rgba(248, 113, 113, 0.6);
+}
